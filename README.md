@@ -6,6 +6,8 @@ I wanted to compare three different approaches to the same problem: Linear Regre
 
 XGBoost performed the best using the original features, with a mean absolute error of 17.93 cycles and an RMSE of 24.79 cycles. One interesting finding was that adding rolling features did not necessarily improve the results. They helped Linear Regression slightly but reduced the performance of both tree-based models.
 
+**Dataset:** NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set (FD001) — [Download dataset (ZIP)](https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip)
+
 ## References
 
 - Saxena, Abhinav, et al. "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation." *2008 International Conference on Prognostics and Health Management*, IEEE, 2008. [DOI](https://doi.org/10.1109/PHM.2008.4711414).
