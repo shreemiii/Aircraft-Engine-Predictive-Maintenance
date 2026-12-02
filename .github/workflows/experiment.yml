@@ -1,0 +1,26 @@
+name: FD001 experiment
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/**'
+      - 'run_experiment.py'
+      - 'requirements.txt'
+      - '.github/workflows/experiment.yml'
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python run_experiment.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd001-results
+          path: results/
